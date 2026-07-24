@@ -48,7 +48,7 @@ Basic-Weather-App/
 
 ## 📸 Screenshot
 
-![Weather App](c:\Users\Pranjal\OneDrive\Pictures\Screenshots\Weather-App.png)
+![Weather App](Screenshots/Weather-App.png)
 
 ---
 
